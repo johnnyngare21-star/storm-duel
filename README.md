@@ -2,6 +2,8 @@
 
 A pirate ship battle in the browser, built with Three.js in a single HTML file. You sail a brigantine through a night storm with one cannon. After 30 seconds an enemy ship comes out of the fog. Sink it before it sinks you, or before the sea does.
 
+![Two brigantines trading cannon fire in a night storm](docs/battle.gif)
+
 ## Play
 
 Open `index.html` in a desktop browser with WebGL 2. There is nothing to install or build.
@@ -37,6 +39,20 @@ On touch screens, on-screen buttons cover the main controls.
 - **Reef in a gust.** Full sail with the wind on your side can roll you over.
 - **Trim to the green line.** On the sail dial, line up the yard with the green line for the most drive.
 
+## Screenshots
+
+**Lining up a broadside.** The red arc and ring mean the shot will hit.
+
+![Side view of both ships with the red aiming arc on the enemy hull](docs/broadside.jpg)
+
+**The gunner's view**, looking out across the deck.
+
+![View from the deck past the crew to the enemy ship](docs/gunner.jpg)
+
+**Capsized**, with wreckage drifting off.
+
+![The capsized ship lying on its side among floating wreckage](docs/capsized.jpg)
+
 ## How it works
 
 - **Ocean:** one table of eight Gerstner waves drives the water's shape, its shading and the ship physics.
@@ -57,3 +73,7 @@ All the code is in `index.html`. Useful places to start:
 - `TIERS`: the graphics quality steps
 - `captain()`: the enemy's tactics and aim
 - `window.stormDuel`: a handle for experimenting from the browser console
+
+## License
+
+[MIT](LICENSE). Three.js is also MIT licensed and is loaded separately, not included here.
